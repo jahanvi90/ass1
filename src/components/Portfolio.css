@@ -1,0 +1,8 @@
+.portfolio .grid{grid-template-columns:1fr 1fr;align-items:center}
+.portfolio h3{font-size:28px;margin-bottom:8px}
+.portfolio p{color:var(--muted)}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.thumb{background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:3/4;display:flex;align-items:center;justify-content:center}
+@media (max-width:900px){
+  .portfolio .grid{grid-template-columns:1fr}
+}

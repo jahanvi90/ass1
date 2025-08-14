@@ -1,0 +1,10 @@
+.header-wrap{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(160%) blur(6px);
+  z-index:50;border-bottom:1px solid var(--border)}
+.header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{color:var(--muted);font-weight:600}
+.nav a:hover{color:var(--text)}
+.cv{padding:.6rem 1rem;border-radius:10px;border:1px solid var(--border);background:#fff}
+@media (max-width:820px){
+  .nav{display:none}
+}
